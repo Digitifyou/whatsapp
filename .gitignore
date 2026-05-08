@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# WhatsApp Session Data (CRITICAL: Do not upload these)
+sessions/
+.wwebjs_cache/
+.wwebjs_auth/
+
+# Local configuration
+.env
+
+# Logs
+*.log
+debug.log
